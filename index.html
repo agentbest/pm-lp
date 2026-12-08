@@ -146,6 +146,9 @@
   }
   .brand small{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;color:var(--ink-faint);font-weight:600}
   .nav-links{display:flex;align-items:center;gap:28px}
+  /* 12/8 ヘッダーに「記事」を足した。項目を折り返さず、幅が足りない画面ではページ内リンク（#〜）を畳む */
+  .nav-links{gap:16px}.nav-links a{white-space:nowrap}
+  @media (max-width:1180px){.nav-links a[href^="#"]{display:none}}
   .nav-links a{font-size:.86rem;color:var(--ink-soft);font-weight:600}
   .nav-links a:hover{color:var(--ink)}
   .nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:#1c1204}
@@ -462,6 +465,7 @@
       <a href="#companies">紹介企業</a>
       <a href="#process">支援の流れ</a>
       <a href="#faq">よくある質問</a>
+      <a href="https://www.pmtenshoku.com/career-media/">記事</a>
       <a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">求人を探す&#8599;</a>
       <a href="https://www.agent-best.net/" target="_blank" rel="noopener">公式サイト&#8599;</a>
       <a href="/pickup/">おすすめ企業</a>
